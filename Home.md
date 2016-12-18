@@ -2,7 +2,7 @@
 
 | Current Version|
 | :---: |
-| [**1.2**](https://retropie.org.uk/download/) |
+| [**1.2**](Download) |
 |[Changelog](Changelogs)|
 
 # [Software](Software)
