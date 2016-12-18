@@ -1,5 +1,14 @@
 #Software
 
+* [Installation](#installation)
+* [Constructor](#constructor)
+* [Simple Methods](#simple-methods)
+* [Complex Method](#complex-method)
+* [Example](https://github.com/AlonsoLP/Arduino-L298N-Library/blob/master/examples/L298N_Test/L298N_Test.ino)
+* [Troubleshooting](#troubleshooting)
+  * [Left is right, right is left!](#left-is-right-right-is-left)
+  * [Motors (one or both) does not work!](#motors-one-or-both-does-not-work)
+
 ##Installation
 
 Download the ZIP file with the library. The link is located in **Current Version** table at the top of wiki main page.
