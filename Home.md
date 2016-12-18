@@ -3,7 +3,7 @@
 | Current Version|
 | :---: |
 | [**1.2**](Download) |
-|[Changelog](Changelogs)|
+|[Changelog](Changelog)|
 
 # [Software](Software)
 * Installation
