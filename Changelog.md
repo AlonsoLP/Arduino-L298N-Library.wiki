@@ -1,6 +1,6 @@
 # Changelog
 
-This page is a changelog for each Arduino L298N Library version. For a complete list of all commits to the source code see [here:](https://github.com/AlonsoLP/Arduino-L298N-Library/commits/master)
+This page is a changelog for each Arduino L298N Library version. For a complete list of all commits to the source code see [here](https://github.com/AlonsoLP/Arduino-L298N-Library/commits/master).
 
 ### Version 1.2: (December 19, 2016)
 Changes since 1.1:
