@@ -61,7 +61,7 @@ For an example source code see [here](https://github.com/AlonsoLP/Arduino-L298N-
 
 #### Left is right, right is left!
 
-Exchange motor wires A<->B (hardware method) or put invert `true` when create object (software method).
+Exchange motor wires A<->B (hardware method) or set invert `true` when create the object (software method).
 
 #### Motors (one or both) does not work!
 
