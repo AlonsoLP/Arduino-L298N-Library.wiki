@@ -4,7 +4,7 @@ This page is a changelog for each Arduino L298N Library version. For a complete 
 
 ### Version 1.2: (December 19, 2016)
 Changes since 1.1:
-* Added simple methods for basic orders (easy reading code).
+* Added simple methods for basic orders (code readability).
 * Fixed *no need check* in constructor.
 * Cosmetic fixes.
 
