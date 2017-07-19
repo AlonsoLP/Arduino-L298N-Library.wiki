@@ -1,4 +1,4 @@
-#Software
+## Software
 
 * [Installation](#installation)
 * [Constructor](#constructor)
@@ -9,7 +9,7 @@
   * [Left is right, right is left!](#left-is-right-right-is-left)
   * [Motors (one or both) does not work!](#motors-one-or-both-does-not-work)
 
-##Installation
+### Installation
 
 Download the ZIP file with the library. The link is located in **Current Version** table at the top of wiki main page.
 
@@ -17,9 +17,9 @@ In the Arduino IDE, navigate to Sketch > Include Library. At the top of the drop
 
 Return to the Sketch > Import Library menu. You should now see the library at the bottom of the drop-down menu. It is ready to be used in your sketch. The zip file will have been expanded in the libraries folder in your Arduino sketches directory. The Library will be available to use in sketches, but examples for the library will not be exposed in the File > Examples until after the IDE has restarted.
 
-#####Source: [Arduino Guides](https://www.arduino.cc/en/Guide/Libraries)
+#### Source: [Arduino Guides](https://www.arduino.cc/en/Guide/Libraries)
 
-##Constructor
+### Constructor
 
 `L298N driver(ena, in1, in2, in3, in4, enb [, invert][, minspeed]);`
 
@@ -35,7 +35,7 @@ Return to the Sketch > Import Library menu. You should now see the library at th
 
 `minspeed` - [Optional] Minimum speed motors can handle before stop.
 
-##Simple Methods
+### Simple Methods
 
 `driver.stop([brake][, delay_time])` - Stop vehicle (using brakes if `true`) and waits `delay_time`.
 
@@ -47,17 +47,17 @@ Return to the Sketch > Import Library menu. You should now see the library at th
 
 `driver.right([speed][, delay_time])` - Rotate right and waits `delay_time`.
 
-##Complex Method
+### Complex Method
 
 `driver.drive([direction][, speed][, slave_percent][, delay_time])`
 
 Send an order to motors. If no `direction` given, go strait ahead. `slave_percent` (0-100) works only on `FORWARD_L`, `FORWARD_R`, `BACKWARD_L` and `BACKWARD_R`. It defines the slave motor speed. If `speed` is 150 and `slave_percent` is 50, then `slave_speed` is 75 (150*50/100).
 
-##Example
+### Example
 
 For an example source code see [here](https://github.com/AlonsoLP/Arduino-L298N-Library/blob/master/examples/L298N_Test/L298N_Test.ino).
 
-##Troubleshooting
+### Troubleshooting
 
 #### Left is right, right is left!
 
