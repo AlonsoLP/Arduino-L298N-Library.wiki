@@ -1,10 +1,10 @@
-#Hardware
+## Hardware
 
-###What's a L298N?
+### What's a L298N?
 
 The L298N is an integrated monolithic circuit in a 15-lead Multiwatt package. It is a high voltage, high current dual full-bridge driver designed to accept standard TTL logic levels and drive inductive loads such as relays, solenoids, DC and stepping motors. Two enable inputs are provided to enable or disable the device independently of the input signals. The emitters of the lower transistors of each bridge are connected together and the corresponding external terminal can be used for the connection of an external sensing resistor. An additional supply input is provided so that the logic works at a lower voltage.
 
-###Specifications
+### Specifications
 
 * Driver: L298N
 * Driver power supply: +5V~+46V
@@ -19,7 +19,7 @@ The L298N is an integrated monolithic circuit in a 15-lead Multiwatt package. It
 * Driver weight: ~48g
 * Other extensions: current probe, controlling direction indicator, pull-up resistoer switch, logic part power supply.
 
-###Module Diagram
+### Module Diagram
 
 ![alt tag](http://www.geeetech.com/wiki/images/a/a5/L298N_diagram1.jpg)
 
@@ -32,7 +32,7 @@ The L298N is an integrated monolithic circuit in a 15-lead Multiwatt package. It
 * EA/EB: EA/EB is the enable pin for the two motor A/B, the motor speed also can be controlled by the PWM of this pin.
 * IN1/2/3/4: IN1/2/3/4 is the pin for the motor control. Motor B is same as Motor A.
 
-###Control Table
+### Control Table
 
 |ENA/ENB|IN1/3|IN2/4|Description|
 |---|---|---|---|
@@ -42,7 +42,7 @@ The L298N is an integrated monolithic circuit in a 15-lead Multiwatt package. It
 |HIGH|HIGH|LOW|Motor on (forward)|
 |HIGH|HIGH|HIGH|Motor stopped (brake)|
 
-###Sources
+### Sources
 
 * [L298(N/HN/P) Datasheet](https://www.sparkfun.com/datasheets/Robotics/L298_H_Bridge.pdf)
 * [GeeeTech](http://www.geeetech.com/wiki/index.php/L298N_Motor_Driver_Board)
