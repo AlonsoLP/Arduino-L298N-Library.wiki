@@ -1,11 +1,11 @@
-#Arduino L298N Library Wiki
+## Arduino L298N Library Wiki
 
 | Current Version|
 | :---: |
 | [**1.2**](https://github.com/AlonsoLP/Arduino-L298N-Library/archive/master.zip) |
 |[Changelog](Changelog)|
 
-###Software
+### Software
 * [Installation](Software#installation)
 * [Constructor](Software#constructor)
 * [Simple Methods](Software#simple-methods)
@@ -13,7 +13,7 @@
 * [Example](https://github.com/AlonsoLP/Arduino-L298N-Library/blob/master/examples/L298N_Test/L298N_Test.ino)
 * [Troubleshooting](Software#troubleshooting)
 
-###Hardware
+### Hardware
 * [What's a L298N?](Hardware#whats-a-l298n)
 * [Specifications](Hardware#specifications)
 * [Module Diagram](Hardware#module-diagram)
