@@ -10,11 +10,11 @@ Changes since 1.1:
 
 ### Version 1.1: (December 18, 2016)
 Changes since 1.0:
-* Code rewrited.
+* Code rewrite.
 * Simplified method list.
 * Direction variables reflects bits used to configure motors, no need to code it separately.
-* You can turn backward.
-* Added invert to constructor to avoid motor wire exchange when left is right and vice versa.
+* You can now turn backward.
+* Added invert to constructor to avoid motor wire exchange (when left is right and vice versa).
 
 ### Version 1.0: (December 16, 2016)
 * Initial release.
