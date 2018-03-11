@@ -2,7 +2,7 @@
 
 | Current Version|
 | :---: |
-| [**1.2**](https://github.com/AlonsoLP/Arduino-L298N-Library/archive/master.zip) |
+| [**1.21**](https://github.com/AlonsoLP/Arduino-L298N-Library/archive/master.zip) |
 |[Changelog](Changelog)|
 
 ### Software
