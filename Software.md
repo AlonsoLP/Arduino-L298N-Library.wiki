@@ -66,14 +66,16 @@ The `slave_percent` (0-100%) parameter is an advanced feature that works exclusi
 
 ### Smooth Drive Method
 
-`driver.smoothDrive(direction, [start_speed], [end_speed], [step_delay])`
+`driver.smoothDrive([direction], [start_speed], [end_speed], [step_delay])`
 
 Executes a non-blocking progressive acceleration or deceleration. It smoothly transitions the motors from `start_speed` to `end_speed` by incrementally adjusting the PWM signal. 
 
-* `direction` - **[Required]** The target direction (e.g., `driver.FORWARD`, `driver.BACKWARD`).
+* `direction` - **[Optional]** The target direction (e.g., `driver.FORWARD`, `driver.BACKWARD`). Default is `driver.FORWARD`.
 * `start_speed` - **[Optional]** The initial PWM speed. Default is `0`.
 * `end_speed` - **[Optional]** The target PWM speed. Default is `255`.
 * `step_delay` - **[Optional]** The time in milliseconds to wait between each speed increment (determines acceleration curve). Default is `5` ms.
+
+> **Quick Tip:** Calling `driver.smoothDrive();` with no arguments will automatically accelerate the vehicle straight forward from a full stop to maximum speed.
 
 ---
 
