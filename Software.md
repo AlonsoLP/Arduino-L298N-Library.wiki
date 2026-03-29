@@ -62,6 +62,8 @@ Sends a specific configuration order to the motors. If no `direction` is given, 
 The `slave_percent` (0-100%) parameter is an advanced feature that works exclusively with the `FORWARD_L`, `FORWARD_R`, `BACKWARD_L`, and `BACKWARD_R` directions. It defines the speed of the slower "slave" motor to correct trajectory drifting. 
 * *Example:* If `speed` is set to 150 and `slave_percent` is 50, then the slave motor's speed will be 75 (150 * 50 / 100).
 
+> **Smart Hardware Protection:** You don't need to worry about blowing up your L298N chip by suddenly switching from full-speed forward to full-speed backward. The `drive()` method features built-in deadtime protection. If it detects a drastic change in direction, it automatically cuts the power for 100ms to safely discharge back-EMF voltage before applying the new direction.
+
 ---
 
 ### Smooth Drive Method
