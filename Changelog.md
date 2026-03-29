@@ -2,7 +2,15 @@
 
 This page is a changelog for each Arduino L298N Library version. For a complete list of all commits to the source code see [here](https://github.com/AlonsoLP/Arduino-L298N-Library/commits/master).
 
-### Version 1.21: (March 11, 2018)
+### Version 1.3: (March 29, 2026)
+Changes since 1.2.2:
+* Added smooth transition method.
+
+### Version 1.2.2: (March 29, 2026)
+Changes since 1.2.1:
+* Encapsulated global variables into class members and fixed default parameters.
+
+### Version 1.2.1: (March 11, 2018)
 Changes since 1.2:
 * Cosmetic fixes.
 
