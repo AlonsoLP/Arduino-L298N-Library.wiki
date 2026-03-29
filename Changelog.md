@@ -2,6 +2,10 @@
 
 This page is a changelog for each Arduino L298N Library version. For a complete list of all commits to the source code see [here](https://github.com/AlonsoLP/Arduino-L298N-Library/commits/master).
 
+### Version 1.4: (March 30, 2026)
+Changes since 1.3:
+* Smart hardware protection.
+
 ### Version 1.3: (March 29, 2026)
 Changes since 1.2.2:
 * Added smooth transition method.
